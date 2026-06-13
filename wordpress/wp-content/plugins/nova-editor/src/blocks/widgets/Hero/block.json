@@ -1,0 +1,93 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "nova/hero",
+    "title": "Nova Hero",
+    "category": "nova",
+    "icon": "align-center",
+    "description": "Hero block",
+    "keywords": ["nova", "hero"],
+    "attributes": {
+        "background": {
+            "type": "string",
+            "source": "attribute",
+            "selector": "section",
+            "attribute": "data-background",
+            "default": null
+        },
+        "title": {
+            "type": "string",
+            "source": "html",
+            "selector": "h1,h2,h3"
+        },
+        "titleLevel": {
+            "type": "number",
+            "source": "attribute",
+            "selector": "h1,h2,h3",
+            "attribute": "data-level",
+            "default": 2
+        },
+        "text": {
+            "type": "string",
+            "source": "html",
+            "selector": "div.nova-content",
+            "multiline": "p"
+        },
+        "mainButtonText": {
+            "type": "string",
+            "source": "html",
+            "selector": "a.btn.btn--main"
+        },
+        "mainButtonUrl": {
+            "type": "string",
+            "source": "attribute",
+            "selector": "a.btn.btn--main",
+            "attribute": "href"
+        },
+        "secondaryButtonText": {
+            "type": "string",
+            "source": "html",
+            "selector": "a.btn.btn--secondary"
+        },
+        "secondaryButtonUrl": {
+            "type": "string",
+            "source": "attribute",
+            "selector": "a.btn.btn--secondary",
+            "attribute": "href"
+        },
+        "mediaId": {
+            "type": "number",
+            "source": "attribute",
+            "selector": "img",
+            "attribute": "data-image-id"
+        },
+        "mediaSrc": {
+            "type": "string",
+            "source": "attribute",
+            "selector": "img",
+            "attribute": "src"
+        },
+        "mediaAlt": {
+            "type": "string",
+            "source": "attribute",
+            "selector": "img",
+            "attribute": "alt",
+            "default": null
+        },
+        "mediaWidth": {
+            "type": "number",
+            "source": "attribute",
+            "selector": "img",
+            "attribute": "width",
+            "default": null
+        },
+        "mediaHeight": {
+            "type": "number",
+            "source": "attribute",
+            "selector": "img",
+            "attribute": "height",
+            "default": null
+        }
+    },
+    "editorScript": "file:./index.js"
+}

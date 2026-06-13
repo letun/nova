@@ -1,0 +1,23 @@
+$backgrounds: (
+  "white": #ffffff,
+  "red": #ffb4b4,
+  "green": #d6ffb4,
+  "blue": #b4c8ff,
+  "yellow": #ffd6b4,
+  "gray": #f8f9fa,
+);
+
+// :export {
+//   @each $name, $color in $backgrounds {
+//     bg-#{$name}: $color;
+//   }
+// }
+
+:export {
+  bg-white: #ffffff;
+  bg-red: #ffb4b4;
+  bg-green: #d6ffb4;
+  bg-blue: #b4c8ff;
+  bg-yellow: #ffd6b4;
+  bg-gray: #f8f9fa;
+}

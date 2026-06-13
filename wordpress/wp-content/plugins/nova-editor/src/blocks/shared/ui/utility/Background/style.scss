@@ -1,0 +1,7 @@
+@use "./Background.modules.scss" as bg;
+
+@each $name, $color in bg.$backgrounds {
+  .bg-#{$name} {
+    background-color: var(--bg-#{$name});
+  }
+}

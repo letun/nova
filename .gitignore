@@ -1,0 +1,159 @@
+# ==================== Docker ====================
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Docker data volumes
+data/
+mysql/
+*.sql
+
+# Docker secrets
+*.env.docker
+secrets/
+
+# ==================== PHP ====================
+# Dependencies
+vendor/
+composer.lock
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+php_error.log
+
+# Cache
+/app/cache/*
+!/app/cache/.gitkeep
+
+# Sessions
+/app/sessions/*
+!/app/sessions/.gitkeep
+
+# ==================== WordPress ====================
+# WordPress core
+/wp-config.php
+/wp-content/uploads/
+/wp-content/blogs.dir/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/advanced-cache.php
+/wp-content/wp-cache-config.php
+/wp-content/cache/
+/wp-content/cache/supercache/
+
+# Theme/plugin development
+wp-content/plugins/my-plugin/
+wp-content/themes/my-theme/node_modules/
+
+# ==================== Node.js ====================
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.yarn/
+.pnp.*
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output/
+
+# ==================== React ====================
+# Production builds
+build/
+dist/
+
+# Environment variables
+.env.development.local
+.env.test.local
+.env.production.local
+
+# PWA
+web-generated/
+
+# ==================== TypeScript ====================
+# Compilation
+*.js.map
+*.d.ts
+!types/
+
+# Project references
+.tsbuildinfo
+
+# ==================== IDE ====================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Other editors
+*.swp
+*.swo
+*~
+
+# ==================== OS ====================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ==================== Logs ====================
+logs/
+*.log
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ==================== Cache ====================
+.cache/
+.parcel-cache/
+.eslintcache
+
+# ==================== Temporary files ====================
+.tmp/
+temp/
+*.tmp
+*.temp
+
+# ==================== Database ====================
+*.sqlite
+*.db
+dump.sql
+
+# ==================== SSL ====================
+*.key
+*.cert
+*.pem
+ssl/
+
+# ==================== Uploads ====================
+uploads/
+storage/app/public/
+
+*storybook.log
+storybook-static

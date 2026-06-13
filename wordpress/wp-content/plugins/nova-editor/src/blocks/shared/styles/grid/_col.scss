@@ -1,0 +1,16 @@
+@use "../config/grid-variables" as *;
+
+[class*="#{$grid-prefix}-"] {
+  flex-shrink: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.#{$grid-prefix} {
+  flex: 1 0 0%;
+}
+
+.#{$grid-prefix}-auto {
+  flex: 0 0 auto;
+  width: auto;
+}

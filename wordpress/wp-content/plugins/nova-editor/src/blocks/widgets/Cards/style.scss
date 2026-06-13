@@ -1,0 +1,40 @@
+@forward "./ui/Card/style";
+
+.cards__list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--spacing-xl);
+}
+
+.cards__item {
+  width: calc(33% - var(--spacing-md));
+  margin: 0;
+}
+
+/* Slick update */
+.cards__list.slick-initialized {
+  padding-bottom: 24px;
+}
+.cards__list.slick-initialized .slick-slide.cards__item {
+  display: flex;
+}
+
+.cards__list .slick-slide {
+  margin: 0 25px;
+  display: flex;
+  height: auto !important;
+}
+
+.cards__list .slick-list {
+  margin: 0 -20px;
+}
+
+.cards__list .slick-track {
+  display: flex;
+  align-items: stretch;
+}
+
+.cards__list .slick-dots {
+  margin-top: 24px;
+}

@@ -1,0 +1,19 @@
+.section {
+  padding: calc(var(--spacing-xl) * 2);
+  max-width: 100%;
+  margin: 0 auto !important;
+}
+
+.section__heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.section__heading--center {
+  align-items: center;
+}
+
+.section__heading--middle {
+  justify-content: center;
+}

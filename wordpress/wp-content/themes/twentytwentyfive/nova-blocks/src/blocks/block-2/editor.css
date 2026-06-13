@@ -1,0 +1,12 @@
+.wp-block-nova-blocks-block-2 .block-2 {
+  outline: 2px dashed #666;
+  opacity: 0.8;
+}
+
+.wp-block-nova-blocks-block-2 .block-2:hover {
+  opacity: 1;
+}
+
+.wp-block-nova-blocks-block-2 .block-2 p {
+  min-height: 60px;
+}

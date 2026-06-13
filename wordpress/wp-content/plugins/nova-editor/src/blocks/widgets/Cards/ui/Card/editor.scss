@@ -1,0 +1,26 @@
+.card {
+  position: relative;
+}
+
+.card__remove {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  font-size: 18px;
+  line-height: 1;
+  width: 20px;
+  height: 20px;
+}
+
+.card.card__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  min-height: 200px;
+
+  span {
+    font-size: 22px;
+    line-height: 1;
+  }
+}

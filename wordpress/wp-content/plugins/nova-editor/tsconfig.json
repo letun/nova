@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/blocks/*"],
+      "@app/*": ["./src/blocks/app/*"],
+      "@widgets/*": ["./src/blocks/widgets/*"],
+      "@shared/*": ["./src/blocks/shared/*"],
+      "@scss/*": ["./src/scss/*"]
+    },
+    "skipLibCheck": true,
+    "strict": false,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "module": "Node16",
+    "moduleResolution": "node16",
+    "target": "ES2020",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "incremental": true,
+    "allowImportingTsExtensions": true
+  },
+    "include": ["src/blocks/**/*", "types/**/*"],
+    "typeRoots": ["types", "node_modules/@types"],
+    "exclude": ["node_modules", "build", "**/*.test.*", "**/__tests__/*"]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "module",
+  "name": "nova-editor",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm run build:blocks",
+    "build:blocks": "wp-scripts build ./src/blocks/index.ts --output-path=./build",
+    "dev": "npm run dev:blocks",
+    "dev:blocks": "wp-scripts start ./src/blocks/index.ts --output-path=./build"
+  },
+  "devDependencies": {
+    "@types/wordpress__block-editor": "^14.21.2",
+    "@types/wordpress__blocks": "^12.0.0",
+    "@wordpress/scripts": "^26.0.0",
+    "autoprefixer": "^10.4.0",
+    "npm-run-all": "^4.1.5",
+    "postcss": "^8.4.0",
+    "sass": "^1.66.1",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@storybook/react": "^10.3.5",
+    "@wordpress/block-editor": "^12.0.0",
+    "@wordpress/blocks": "^12.0.0",
+    "@wordpress/components": "^25.0.0",
+    "@wordpress/element": "^5.0.0",
+    "@wordpress/media-utils": "^4.0.0"
+  }
+}

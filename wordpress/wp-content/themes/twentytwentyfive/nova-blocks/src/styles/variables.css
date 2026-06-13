@@ -1,0 +1,9 @@
+:root {
+  --block-primary-bg: #e6f7ff;
+  --block-secondary-bg: #fff9e6;
+  --block-text: #2d3748;
+  --block-spacing: 1.5rem;
+  --block-radius: 6px;
+  --block-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}

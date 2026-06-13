@@ -1,0 +1,93 @@
+version: "3.8"
+
+services:
+  # MySQL Database
+  db:
+    image: mysql:8.0
+    container_name: wp-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./mysql:/docker-entrypoint-initdb.d
+    networks:
+      - wp-network
+
+  # PHP 8 + FPM
+  php:
+    build:
+      context: .
+      dockerfile: Dockerfile-php
+    container_name: wp-php
+    restart: unless-stopped
+    volumes:
+      - ./wordpress:/var/www/html
+    networks:
+      - wp-network
+    depends_on:
+      - db
+
+  # Nginx Web Server
+  nginx:
+    image: nginx:1.24-alpine
+    container_name: wp-nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./wordpress:/var/www/html
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+    networks:
+      - wp-network
+    depends_on:
+      - php
+
+  phpmyadmin:
+    image: phpmyadmin:5.2.1
+    container_name: my-wp-phpmyadmin
+    restart: unless-stopped
+    ports:
+      - "8888:80"
+    environment:
+      PMA_HOST: db
+      PMA_PORT: 3306
+      PMA_USER: root
+      PMA_PASSWORD: root_password
+      PMA_ARBITRARY: 0
+      UPLOAD_LIMIT: 128M
+    networks:
+      - wp-network
+    depends_on:
+      - db
+
+  storybook:
+    image: node:22-alpine
+    container_name: wp-storybook
+    restart: unless-stopped
+    ports:
+      - "6006:6006"
+    working_dir: /app
+    volumes:
+      - ./storybook:/app
+      - ./wordpress/wp-content/plugins/nova-editor/src:/app/src
+      - ./wordpress/wp-content/plugins/nova-editor/build:/app/build
+      - /app/node_modules
+    command: sh -c "npm install && npm run storybook"
+    networks:
+      - wp-network
+    # Если storybook находится внутри проекта WordPress
+    # volumes:
+    #     - ./wordpress/wp-content/themes/your-theme:/app
+    environment:
+      - NODE_ENV=development
+
+volumes:
+  db_data:
+
+networks:
+  wp-network:
+    driver: bridge

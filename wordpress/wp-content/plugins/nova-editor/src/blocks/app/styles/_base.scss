@@ -1,0 +1,134 @@
+h1,
+.h1 {
+  font-size: var(--h1-size);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: var(--space-lg);
+  margin-top: 0;
+}
+
+h2,
+.h2 {
+  font-size: var(--h2-size);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: var(--space-md);
+  margin-top: 0;
+}
+
+h3,
+.h3 {
+  font-size: var(--h3-size);
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: var(--space-md);
+  margin-top: 0;
+}
+
+h4,
+.h4 {
+  font-size: var(--h4-size);
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: var(--space-xs);
+  margin-top: 0;
+}
+
+h5,
+.h5 {
+  font-size: var(--h5-size);
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: var(--space-xs);
+  margin-top: 0;
+}
+
+h6,
+.h6 {
+  font-size: var(--h6-size);
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: var(--space-xs);
+  margin-top: 0;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: var(--space-md);
+  font-size: var(--text-size);
+  line-height: var(--line-height-base);
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+
+  &:hover {
+    color: var(--link-color-hover);
+    text-decoration: underline;
+  }
+}
+
+ul,
+ol {
+  margin-top: 0;
+  margin-bottom: var(--space-md);
+  padding-left: var(--space-lg);
+}
+
+li {
+  margin-bottom: var(--space-sm);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 1px solid var(--border-color);
+  text-align: left;
+}
+
+th {
+  font-weight: 600;
+  background-color: var(--border-color);
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  cursor: pointer;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+blockquote {
+  margin: 0 0 1rem 0;
+  padding-left: 1rem;
+  border-left: 4px solid var(--bg-blue);
+  color: var(--text-gray);
+}
+
+hr {
+  margin: var(--spacing-lg) 0;
+  border: 0;
+  border-top: 1px solid var(--border-color);
+}

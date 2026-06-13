@@ -1,0 +1,7 @@
+{
+    "extends": ["eslint:recommended", "@wordpress/eslint-plugin"],
+    "ignorePatterns": ["node_modules/", "build/", "**/*.min.js"],
+    "rules": {
+        "@typescript-eslint/no-var-requires": "off"
+    }
+}

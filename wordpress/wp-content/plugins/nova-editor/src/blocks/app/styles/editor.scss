@@ -1,0 +1,10 @@
+@forward "../../widgets/editor";
+
+.wp-block[data-type*="nova/"] {
+  max-width: 1200px !important;
+  width: 100%;
+}
+
+.wp-block.is-selected[data-type*="nova/"] {
+  border: 1px solid;
+}

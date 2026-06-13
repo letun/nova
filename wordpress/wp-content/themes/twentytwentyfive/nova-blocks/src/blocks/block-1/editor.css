@@ -1,0 +1,8 @@
+.wp-block-nova-blocks-block-1 .block-1 {
+  outline: 2px dashed #999;
+  opacity: 0.8;
+}
+
+.wp-block-nova-blocks-block-1 .block-1:hover {
+  opacity: 1;
+}

@@ -1,0 +1,16 @@
+.block-2 {
+  padding: var(--block-spacing);
+  border-radius: var(--block-radius);
+  box-shadow: var(--block-shadow);
+  transition: var(--transition);
+}
+
+.block-2.is-primary {
+  background-color: var(--block-primary-bg);
+  color: var(--block-text);
+}
+
+.block-2.is-secondary {
+  background-color: var(--block-secondary-bg);
+  color: var(--block-text);
+}

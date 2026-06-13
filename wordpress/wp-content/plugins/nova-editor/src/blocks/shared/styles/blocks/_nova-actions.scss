@@ -1,0 +1,9 @@
+.nova-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.nova-actions::first-child {
+  margin-top: 0;
+}

@@ -1,0 +1,57 @@
+@use "sass:map";
+@use "sass:list";
+
+@use "../config/breakpoints" as *;
+
+@mixin media-up($breakpoint) {
+  $width: map.get($breakpoints, $breakpoint);
+  @if $width {
+    @media (min-width: $width) {
+      @content;
+    }
+  } @else {
+    @warn 'Breakpoint "#{$breakpoint}" not found in $breakpoints map.';
+  }
+}
+
+@mixin media-down($breakpoint) {
+  $width: map.get($breakpoints, $breakpoint);
+  @if $width {
+    @media (max-width: calc(#{$width} - 1px)) {
+      @content;
+    }
+  }
+}
+
+@mixin media-between($from, $to) {
+  $min: map.get($breakpoints, $from);
+  $max: map.get($breakpoints, $to);
+  @if $min and $max {
+    @media (min-width: $min) and (max-width: calc(#{$max} - 1px)) {
+      @content;
+    }
+  }
+}
+
+@mixin media-only($breakpoint) {
+  $breakpoint-value: map.get($breakpoints, $breakpoint);
+
+  @if $breakpoint-value {
+    $breakpoint-keys: map.keys($breakpoints);
+    $current-index: list.index($breakpoint-keys, $breakpoint);
+    $next-breakpoint: null;
+
+    @if $current-index < list.length($breakpoint-keys) {
+      $next-breakpoint: list.nth($breakpoint-keys, $current-index + 1);
+      $next-value: map.get($breakpoints, $next-breakpoint);
+
+      @media (min-width: $breakpoint-value) and (max-width: calc(#{$next-value} - 1px)) {
+        @content;
+      }
+    } @else {
+      @media (min-width: $breakpoint-value) {
+        @content;
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+@forward "./ui/Card/editor";
+
+.cards__item {
+  width: calc(33% - var(--spacing-md) - 2px);
+}
