@@ -22,3 +22,11 @@ docker-compose up --build
 // Stop and remove containers
 docker-compose down
 ```
+
+## Plugin files
+
+https://github.com/letun/nova/tree/main/wordpress/wp-content/plugins/nova-editor
+
+## Example of a Button component
+
+https://github.com/letun/nova/tree/main/wordpress/wp-content/plugins/nova-editor/src/blocks/shared/ui/interactive/Button
